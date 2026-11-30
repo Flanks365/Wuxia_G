@@ -18,23 +18,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="73a98882-3b4a-4d76-b988-e1e2436ddff8" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Source/lecture18552/Private/Character/NpcCharacter.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Source/lecture18552/Private/Core/LectureGameInstance.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Source/lecture18552/Private/Core/LectureSaveGame.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Source/lecture18552/Public/Character/NpcCharacter.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Source/lecture18552/Public/Core/LectureGameInstance.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Source/lecture18552/Public/Core/LectureSaveGame.h" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.lecture18552.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.lecture18552.dir/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Config/DefaultEngine.ini" beforeDir="false" afterPath="$PROJECT_DIR$/Config/DefaultEngine.ini" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/_Main/Blueprints/BP_Lecture8552_GameMode.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/_Main/Blueprints/BP_Lecture8552_GameMode.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/_Main/Blueprints/BP_NPC.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/_Main/Blueprints/BP_NPC.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/_Main/Blueprints/BP_Player_Character.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/_Main/Blueprints/BP_Player_Character.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/Character/PlayerCharacter.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/Character/PlayerCharacter.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/Components/InventoryComponent.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/Components/InventoryComponent.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/Core/lecture18552_GameMode.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/Core/lecture18552_GameMode.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/Character/PlayerCharacter.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/Character/PlayerCharacter.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/Components/InventoryComponent.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/Components/InventoryComponent.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/Core/lecture18552_GameMode.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/Core/lecture18552_GameMode.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/level_main.umap" beforeDir="false" afterPath="$PROJECT_DIR$/Content/level_main.umap" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
