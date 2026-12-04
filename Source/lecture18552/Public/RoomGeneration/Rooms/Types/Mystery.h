@@ -6,20 +6,18 @@
 #include "RoomGeneration/Rooms/BaseRoom.h"
 #include "Mystery.generated.h"
 
+/**
+ * No enemies and no reward bubbles: clears as soon as it activates,
+ * so the portals are there straight away. Room-specific content comes later.
+ */
 UCLASS()
 class LECTURE18552_API AMystery : public ABaseRoom
 {
 	GENERATED_BODY()
 
 public:
-	// Sets default values for this actor's properties
 	AMystery();
 
 protected:
-	// Called when the game starts or when spawned
-	virtual void BeginPlay() override;
-
-public:
-	// Called every frame
-	virtual void Tick(float DeltaTime) override;
+	virtual void OnActivated() override;
 };

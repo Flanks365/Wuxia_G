@@ -18,8 +18,35 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="73a98882-3b4a-4d76-b988-e1e2436ddff8" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.lecture18552.dir/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.lecture18552.dir/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.lecture18552.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.lecture18552.dir/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/level_main.umap" beforeDir="false" afterPath="$PROJECT_DIR$/Content/level_main.umap" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/_Main/mechanics/Interactables/Industrial_machine-553bd4eb/fbx/device5.FBX" beforeDir="false" afterPath="$PROJECT_DIR$/Content/_Main/mechanics/Interactables/Industrial_machine-553bd4eb/fbx/device5.FBX" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/_Main/mechanics/Interactables/Shrine/Textures/ShrineDiffuse.png" beforeDir="false" afterPath="$PROJECT_DIR$/Content/_Main/mechanics/Interactables/Shrine/Textures/ShrineDiffuse.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/Components/HealthComponent.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/Components/HealthComponent.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/Components/InventoryComponent.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/Components/InventoryComponent.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/Enemies/BaseEnemy.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/Enemies/BaseEnemy.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/Enemies/EnemyStatsComponent.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/Enemies/EnemyStatsComponent.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/Doors/Doors.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/Doors/Doors.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/RoomGenerator.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/RoomGenerator.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/Rooms/BaseRoom.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/Rooms/BaseRoom.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/Rooms/Types/Boss.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/Rooms/Types/Boss.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/Rooms/Types/Combat.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/Rooms/Types/Combat.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/Rooms/Types/Mystery.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/Rooms/Types/Mystery.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/Rooms/Types/Shop.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/RoomGeneration/Rooms/Types/Shop.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Private/Spawner/EnemySpawner.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Private/Spawner/EnemySpawner.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/Components/HealthComponent.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/Components/HealthComponent.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/Components/InventoryComponent.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/Components/InventoryComponent.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/Data/ItemDataAsset.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/Data/ItemDataAsset.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/Enemies/BaseEnemy.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/Enemies/BaseEnemy.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/Doors/Doors.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/Doors/Doors.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/RoomGenerator.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/RoomGenerator.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/Rooms/BaseRoom.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/Rooms/BaseRoom.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/Rooms/Types/Boss.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/Rooms/Types/Boss.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/Rooms/Types/Combat.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/Rooms/Types/Combat.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/Rooms/Types/Mystery.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/Rooms/Types/Mystery.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/Rooms/Types/Shop.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/RoomGeneration/Rooms/Types/Shop.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/Public/Spawner/EnemySpawner.h" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/Public/Spawner/EnemySpawner.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Source/lecture18552/lecture18552.Build.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Source/lecture18552/lecture18552.Build.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -185,29 +212,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;Uproject.lecture18552.executor&quot;: &quot;Run&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;rider.unittesting.toolwindow.stripe.button.shown&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Uproject.lecture18552.executor": "Run",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "rider.unittesting.toolwindow.stripe.button.shown": "true",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings"
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected="Uproject.lecture18552">
     <configuration name="Engine" type="Uproject" factoryName="rider.uproject">
       <configuration_1 setup="1">
@@ -465,14 +492,17 @@
         <option name="TERMINAL_INTERACTION_BEHAVIOR" value="FORCE_CONSOLE" />
         <option name="PROJECT_FILE_PATH" value="$PROJECT_DIR$/lecture18552.uproject" />
       </configuration_1>
-      <configuration_2>
+      <configuration_2 setup="0">
         <option name="CONFIGURATION" value="DebugGame" />
         <option name="PLATFORM" value="IOS" />
-        <option name="CURRENT_LAUNCH_PROFILE" value="IOS" />
-        <IOS setup="1">
-          <option name="IOSAppBundle" value="$PROJECT_DIR$/Binaries/IOS/lecture18552-IOS-DebugGame.app" />
-          <option name="IS_USER_MODIFIED" value="0" />
-        </IOS>
+        <option name="CURRENT_LAUNCH_PROFILE" value="Local" />
+        <option name="EXECUTABLE_PATH" value="" />
+        <option name="MANDATORY_PROGRAM_PARAMETERS" value="" />
+        <option name="CUSTOM_PROGRAM_PARAMETERS" value="" />
+        <option name="WORKING_DIRECTORY" value="" />
+        <option name="PASS_PARENT_ENVS" value="1" />
+        <option name="USE_EXTERNAL_CONSOLE" value="1" />
+        <option name="TERMINAL_INTERACTION_BEHAVIOR" value="AUTO_DETECT" />
         <option name="PROJECT_FILE_PATH" value="$PROJECT_DIR$/lecture18552.uproject" />
       </configuration_2>
       <configuration_3 setup="1">
@@ -527,14 +557,17 @@
         <option name="TERMINAL_INTERACTION_BEHAVIOR" value="FORCE_CONSOLE" />
         <option name="PROJECT_FILE_PATH" value="$PROJECT_DIR$/lecture18552.uproject" />
       </configuration_6>
-      <configuration_7>
+      <configuration_7 setup="0">
         <option name="CONFIGURATION" value="Development" />
         <option name="PLATFORM" value="IOS" />
-        <option name="CURRENT_LAUNCH_PROFILE" value="IOS" />
-        <IOS setup="1">
-          <option name="IOSAppBundle" value="$PROJECT_DIR$/Binaries/IOS/lecture18552.app" />
-          <option name="IS_USER_MODIFIED" value="0" />
-        </IOS>
+        <option name="CURRENT_LAUNCH_PROFILE" value="Local" />
+        <option name="EXECUTABLE_PATH" value="" />
+        <option name="MANDATORY_PROGRAM_PARAMETERS" value="" />
+        <option name="CUSTOM_PROGRAM_PARAMETERS" value="" />
+        <option name="WORKING_DIRECTORY" value="" />
+        <option name="PASS_PARENT_ENVS" value="1" />
+        <option name="USE_EXTERNAL_CONSOLE" value="1" />
+        <option name="TERMINAL_INTERACTION_BEHAVIOR" value="AUTO_DETECT" />
         <option name="PROJECT_FILE_PATH" value="$PROJECT_DIR$/lecture18552.uproject" />
       </configuration_7>
       <configuration_8 setup="1">
@@ -576,14 +609,17 @@
         <option name="TERMINAL_INTERACTION_BEHAVIOR" value="FORCE_CONSOLE" />
         <option name="PROJECT_FILE_PATH" value="$PROJECT_DIR$/lecture18552.uproject" />
       </configuration_10>
-      <configuration_11>
+      <configuration_11 setup="0">
         <option name="CONFIGURATION" value="Shipping" />
         <option name="PLATFORM" value="IOS" />
-        <option name="CURRENT_LAUNCH_PROFILE" value="IOS" />
-        <IOS setup="1">
-          <option name="IOSAppBundle" value="$PROJECT_DIR$/Binaries/IOS/lecture18552-IOS-Shipping.app" />
-          <option name="IS_USER_MODIFIED" value="0" />
-        </IOS>
+        <option name="CURRENT_LAUNCH_PROFILE" value="Local" />
+        <option name="EXECUTABLE_PATH" value="" />
+        <option name="MANDATORY_PROGRAM_PARAMETERS" value="" />
+        <option name="CUSTOM_PROGRAM_PARAMETERS" value="" />
+        <option name="WORKING_DIRECTORY" value="" />
+        <option name="PASS_PARENT_ENVS" value="1" />
+        <option name="USE_EXTERNAL_CONSOLE" value="1" />
+        <option name="TERMINAL_INTERACTION_BEHAVIOR" value="AUTO_DETECT" />
         <option name="PROJECT_FILE_PATH" value="$PROJECT_DIR$/lecture18552.uproject" />
       </configuration_11>
       <configuration_12 setup="1">

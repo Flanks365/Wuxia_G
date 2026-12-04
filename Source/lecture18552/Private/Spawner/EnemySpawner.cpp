@@ -200,5 +200,10 @@ ABaseEnemy* AEnemySpawner::SpawnEnemyAtTransform(TSubclassOf<ABaseEnemy> EnemyCl
 	// If the spot overlaps something, nudge the enemy to a free spot
 	Params.SpawnCollisionHandlingOverride = ESpawnActorCollisionHandlingMethod::AdjustIfPossibleButAlwaysSpawn;
 
-	return World->SpawnActor<ABaseEnemy>(EnemyClass, SpawnTransform, Params);
+	ABaseEnemy* Enemy = World->SpawnActor<ABaseEnemy>(EnemyClass, SpawnTransform, Params);
+	if (Enemy)
+	{
+		OnEnemySpawned.Broadcast(Enemy);
+	}
+	return Enemy;
 }

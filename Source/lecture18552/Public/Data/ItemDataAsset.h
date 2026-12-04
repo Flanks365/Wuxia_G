@@ -4,6 +4,7 @@
 
 #include "CoreMinimal.h"
 #include "Engine/DataAsset.h"
+#include "Items/ItemTypes.h"
 #include "ItemDataAsset.generated.h"
 
 /**
@@ -55,4 +56,8 @@ class LECTURE18552_API UItemDataAsset : public UPrimaryDataAsset
 public:
 	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Item")
 	FItemData ItemData;
+
+	// Used by the reward rolls and for UI colour. Weapons get their rarity per drop instead.
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Item")
+	EItemRarity Rarity = EItemRarity::Common;
 };

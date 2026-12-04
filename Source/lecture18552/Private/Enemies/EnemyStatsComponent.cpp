@@ -2,6 +2,7 @@
 
 
 #include "Enemies/EnemyStatsComponent.h"
+#include "Components/HealthComponent.h"
 
 #include "GameFramework/Character.h"
 #include "GameFramework/CharacterMovementComponent.h"
@@ -24,6 +25,15 @@ void UEnemyStatsComponent::InitializeStats()
 {
 	CurrentStats = BaseStats;
 	CurrentHealth = CurrentStats.MaxHealth;
+
+	// HealthComponent is the real health now; give it this enemy's HP and DEF.
+	if (AActor* OwnerActor = GetOwner())
+	{
+		if (UHealthComponent* Health = OwnerActor->FindComponentByClass<UHealthComponent>())
+		{
+			Health->InitHealth(CurrentStats.MaxHealth, CurrentStats.Defense);
+		}
+	}
 
 	ACharacter* OwnerCharacter = Cast<ACharacter>(GetOwner());
 	if (!OwnerCharacter)

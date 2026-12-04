@@ -3,23 +3,19 @@
 #pragma once
 
 #include "CoreMinimal.h"
-#include "RoomGeneration/Rooms/BaseRoom.h"
+#include "RoomGeneration/Rooms/Types/Combat.h"
 #include "Boss.generated.h"
 
+/**
+ * Same flow as a combat room (spawn, kill all, reward bubbles, portals).
+ * Set its SpawnerClass to a spawner that spawns the boss.
+ * The generator uses the boss reward pool, and the 3rd boss ends the run.
+ */
 UCLASS()
-class LECTURE18552_API ABoss : public ABaseRoom
+class LECTURE18552_API ABoss : public ACombat
 {
 	GENERATED_BODY()
 
 public:
-	// Sets default values for this actor's properties
 	ABoss();
-
-protected:
-	// Called when the game starts or when spawned
-	virtual void BeginPlay() override;
-
-public:
-	// Called every frame
-	virtual void Tick(float DeltaTime) override;
 };

@@ -9,6 +9,8 @@
 
 class UBillboardComponent;
 
+DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnEnemySpawned, ABaseEnemy*, Enemy);
+
 /**
  * One enemy option the spawner can pick: which class to spawn, how likely it is
  * to be picked relative to the other options in the same tier, and how many to spawn at once.
@@ -57,6 +59,17 @@ class LECTURE18552_API AEnemySpawner : public AActor
 public:
 	AEnemySpawner();
 
+	// Fires once for every enemy this spawner creates. Rooms use it to count enemies.
+	UPROPERTY(BlueprintAssignable, Category = "Spawning")
+	FOnEnemySpawned OnEnemySpawned;
+
+	// Public so rooms can trigger it. Does nothing if this spawner has already spawned.
+	UFUNCTION(BlueprintCallable, Category = "Spawning")
+	void SpawnEnemy();
+
+	UFUNCTION(BlueprintPure, Category = "Spawning")
+	bool HasSpawned() const { return bHasSpawned; }
+
 protected:
 	UPROPERTY(VisibleAnywhere, Category = "Components")
 	TObjectPtr<USceneComponent> Root;
@@ -92,11 +105,6 @@ protected:
 
 	// Spawns this spawner's enemies one time: picks a tier, then an enemy in that tier,
 	// then a group of it. Does nothing if this spawner has already spawned.
-	UFUNCTION(BlueprintCallable, Category = "Spawning")
-	void SpawnEnemy();
-
-	UFUNCTION(BlueprintPure, Category = "Spawning")
-	bool HasSpawned() const { return bHasSpawned; }
 
 	// Returns the tier picked by SpawnChance, or nullptr if no tier can spawn anything.
 	const FEnemyTierConfig* PickTier() const;

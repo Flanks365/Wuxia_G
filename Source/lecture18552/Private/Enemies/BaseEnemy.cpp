@@ -4,6 +4,7 @@
 #include "Enemies/BaseEnemy.h"
 
 #include "Enemies/EnemyStatsComponent.h"
+#include "Components/HealthComponent.h"
 
 
 ABaseEnemy::ABaseEnemy()
@@ -14,6 +15,7 @@ ABaseEnemy::ABaseEnemy()
 	AutoPossessAI = EAutoPossessAI::PlacedInWorldOrSpawned;
 
 	EnemyStats = CreateDefaultSubobject<UEnemyStatsComponent>(TEXT("EnemyStats"));
+	Health = CreateDefaultSubobject<UHealthComponent>(TEXT("Health"));
 }
 
 void ABaseEnemy::BeginPlay()
